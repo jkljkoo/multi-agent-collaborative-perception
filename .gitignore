@@ -1,0 +1,47 @@
+# ===== Python 字节码与缓存 =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ===== 测试与静态检查缓存 =====
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# ===== IDE / 编辑器 =====
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ===== 虚拟环境（正式实现用 conda coop-torch，不提交环境目录） =====
+.venv/
+venv/
+env/
+ENV/
+conda-meta/
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 模型权重 / 大文件（本项目合成实验无权重，预防性保留） =====
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# ===== 日志与临时产物 =====
+*.log
+tmp/
+temp/
